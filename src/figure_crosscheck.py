@@ -113,7 +113,7 @@ for r in rows:
                     xy=(r["rho"], 1.60), xytext=(r["rho"] + 0.03, 1.42),
                     fontsize=7, color="#2c3e50",
                     arrowprops=dict(arrowstyle="->", color="#2c3e50", lw=1.0))
-ax.set_title("(b)  where it breaks", fontsize=10, loc="left")
+ax.set_title("(b)  ratio against density", fontsize=10, loc="left")
 ax.legend(loc="upper right", fontsize=7, handlelength=1.4,
           borderaxespad=0.3)
 
@@ -145,8 +145,15 @@ ax.legend(loc="upper center", ncol=2, bbox_to_anchor=(0.5, 1.02),
           fontsize=7, handlelength=1.2, columnspacing=1.2)
 if fvals:
     d = [abs(a - b) for a, b in zip(fvals, cvals)]
-    ax.text(0.5, 0.775,
-            "paired specimens, max gap %.2f" % max(d),
+    lr = np.log([r["E_frame"] / r["E_cont"] for r in rows])
+    lx = np.log([r["rho"] for r in rows])
+    A = np.column_stack([np.ones(len(lx)), lx])
+    cc, *_ = np.linalg.lstsq(A, lr, rcond=None)
+    res = lr - A @ cc
+    s2 = float(res @ res) / max(len(lx) - 2, 1)
+    se = float(np.sqrt((s2 * np.linalg.inv(A.T @ A))[1, 1]))
+    ax.text(0.5, 0.80,
+            r"paired: $\Delta n = %+.2f \pm %.2f$" % (cc[1], se),
             transform=ax.transAxes, ha="center", fontsize=6.8,
             color="#555",
             bbox=dict(facecolor="white", edgecolor="none", pad=1.0,

@@ -529,45 +529,69 @@ boundary of a solid square reproduces a uniform interior field to
 $6\times10^{-17}$ and the exact plane-strain stress to $4\times10^{-15}$, by
 rigid-body tests, and by mesh convergence.
 
-Every accepted mesh reproduces the network's relative density to $1.000000$,
-so the two models see the same solid. Across $32$ paired specimens spanning
-$\bar\rho=0.08$ to $0.40$ and two decades of modulus, the ratio
-$E_{\text{frame}}/E_{\text{continuum}}$ has median $0.93$ and interquartile
-range $[0.83,1.03]$ (Fig.~\ref{fig:cross}a,b); excluding a single outlier
-discussed below, the mean is $0.93\pm0.12$ over $31$ specimens. The beam
-idealisation is therefore slightly conservative, by a median of
-\SI{7}{\percent}, with specimen-to-specimen scatter of order
-\SI{12}{\percent}.
+Every accepted mesh reproduces the network's relative density to better than
+$5\times10^{-5}$, so the two models see the same solid. Of $73$ attempts, $65$
+yielded a paired specimen. Seven unions put the mesher into a generation that
+did not return within a per-case limit of \SI{420}{\second} --- a limit set
+against a typical case of \SI{12}{\second} --- and one produced a mesh
+covering only \SI{2}{\percent} of the solid area, which the fidelity check
+rejected. All eight are recorded as failures and excluded; none of them is a
+converged solution that disagrees.
 
-The disagreement is largest on the most compliant specimens ($r=-0.37$ between
-$|\log(\text{ratio})|$ and $\log E$), which is what the joint treatment
-predicts: when a specimen is held together by a few thin ligaments, the rigid
-offsets matter most. The one outlier is the sparsest network in the set,
-$\bar\rho=0.078$, where the frame is $5.4\times$ stiffer than the continuum.
-Near the percolation limit the beam model should not be trusted, and we do not
-use it there.
+Across the $65$ paired specimens, spanning $\bar\rho=0.077$ to $0.403$ and two
+and a half decades of modulus, the ratio
+$E_{\text{frame}}/E_{\text{continuum}}$ has median $1.001$ and interquartile
+range $[0.87,1.08]$ (Fig.~\ref{fig:cross}a,b); excluding a single outlier
+discussed below, the mean is $0.97\pm0.14$ over $64$ specimens. The beam
+idealisation is therefore unbiased in the median, with specimen-to-specimen
+scatter of order \SI{14}{\percent}, and \SI{65}{\percent} of specimens fall
+within \SI{15}{\percent} of the continuum.
 
-Most importantly for the conclusions of this paper, the frame does not bias the
-\emph{exponent}. Fitted on identical specimen sets, the frame and the continuum
-return $n=2.07\pm0.33$ and $2.22\pm0.36$ for the ordered family and
-$1.73\pm0.71$ and $1.66\pm0.68$ for Null A --- agreeing to within $0.15$, which
-is small against the $0.81$ separation between families reported in
-Table~\ref{tab:exponents}. These absolute values are not comparable with
-Table~\ref{tab:exponents}: the cross-check runs at $T=200$ with few specimens
-per family, below the sampling threshold used there, and the standard errors
-reflect that. A continuum re-derivation of the exponents at full statistical
-power is left for future work.
+We had expected the disagreement to grow on the most compliant specimens,
+where a few thin ligaments carry the specimen and the rigid joint offsets
+matter most. It does not: the correlation between $|\log(\text{ratio})|$ and
+$\log E$ is only $-0.10$ over the full set. The one outlier is the sparsest
+network measured, $\bar\rho=0.078$, where the frame is $5.4\times$ stiffer
+than the continuum. Near the percolation limit the beam model should not be
+trusted, and we do not use it there, but the degradation is confined to that
+limit rather than spread across the compliant half of the range.
+
+Most importantly for the conclusions of this paper, the frame does not bias
+the \emph{exponent}, and because the two models see the same specimens this
+can be tested pairwise rather than by comparing two independently fitted
+exponents. Writing $\log E_{\text{frame}}=\log E_{\text{continuum}}
++\log(\text{ratio})$, the slope of $\log(\text{ratio})$ against $\log\rhob$ is
+exactly $n_{\text{frame}}-n_{\text{continuum}}$, and the specimen-to-specimen
+scatter in modulus that inflates the separate fits cancels in the ratio. That
+slope is $-0.08\pm0.06$ over the full set, $-0.15\pm0.11$ for the ordered
+family and $+0.01\pm0.05$ for Null~A, bounding the exponent bias at
+$|\Delta n|<0.19$ with \SI{95}{\percent} confidence. This is small against the
+$0.81$ separation between families reported in Table~\ref{tab:exponents}.
+
+The separate fits agree but are much blunter: the frame and the continuum
+return $n=2.17\pm0.26$ and $2.32\pm0.28$ for the ordered family and
+$2.43\pm0.25$ and $2.42\pm0.24$ for Null~A. Their standard errors alone could
+not have excluded a bias the size of the effect, which is why the paired
+statistic is the one we rely on. The two families do separate in the right
+direction here, the ordered family sitting below Null~A by $0.26$, but the
+absolute values are not comparable with Table~\ref{tab:exponents}: the
+cross-check runs at $T=200$ with far fewer specimens per family than the
+sampling threshold used there. A continuum re-derivation of the exponents at
+full statistical power is left for future work.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{figs/crosscheck.png}
 \caption{Beam idealisation against a plane-strain continuum of the identical
 geometry.
-(a) Parity over two decades of modulus; dashed lines are
+(a) Parity over two and a half decades of modulus; dashed lines are
 $\pm\SI{15}{\percent}$.
 (b) Ratio against relative density, with the single near-percolation outlier
 marked.
-(c) Density exponents fitted on identical specimen sets by the two models.}
+(c) Density exponents fitted on identical specimen sets by the two models.
+Because the models see the same specimens, the exponent bias is better
+measured pairwise, as the slope of $\log(\text{ratio})$ against $\log\rhob$;
+that bound is quoted on the panel.}
 \label{fig:cross}
 \end{figure}
 
