@@ -72,10 +72,10 @@ strain energy stored in stretching, with no fitted constants; the free fit
 over $s=0.01$ to $1.00$ is $n=3.14-1.99\,s$. A targeted-assignment experiment
 establishes this causally ($r=-0.91$); the same descriptor orders damage
 tolerance and delocalisation. In three dimensions what decides the effect is
-the dimension of the members, not of the space: it is at most
-\SI{8}{\percent} for plate networks and returns at full strength for beam
-networks built from the same cut (median $15.8$ against $5.2$), all $140$
-matched pairs agreeing. The mechanism
+the dimension of the members, not of the space: plate networks attenuate
+it to \SI{17}{\percent} while beam networks built from the same cut carry
+it in full (median $15.8$ against $5.2$), all $140$ matched pairs
+agreeing. The mechanism
 is a spanning backbone of thick members. The design rule costs nothing in
 mass: put the material on the spans.
 \end{abstract}
@@ -724,7 +724,7 @@ connectivity held to a \SI{0.8}{\percent} spread: at $\alpha=0.7$ the exponent
 runs $1.45\pm0.13$ at $\rs=+1.00$ and $1.88\pm0.18$ at $\rs=+0.30$, with $s$
 falling monotonically from $0.697$ to $0.547$.
 
-\subsection{Three dimensions: the effect all but disappears for plates}
+\subsection{Three dimensions: plates attenuate the effect}
 \label{sec:threed}
 
 The published framework extends to three dimensions by growing plates instead
@@ -761,33 +761,39 @@ of Null B --- narrows the gap, and at $\bar\rho\simeq0.36$ it closes to
 controlled, and it is the only one we report.
 
 \paragraph{Result}
-At $\bar\rho\simeq0.36$, with $Z_3$ matched to \SI{1.8}{\percent} and an
-identical thickness multiset, no grid resolves a significant difference in
-specific stiffness between the ordered and Null~B families. The paired
-difference is $+0.0005\pm0.0297$ ($t=0.04$) on a $48^3$ grid over five seeds,
-$+0.0037\pm0.0315$ ($t=0.20$) on $64^3$ over three, and $+0.0250\pm0.0317$
-($t=1.37$) on $96^3$ over three.
+At $\bar\rho\simeq0.36$, with $Z_3$ matched to \SI{1.8}{\percent} and a
+matched thickness multiset, plate networks do carry the effect, but weakly.
+Over twelve paired seeds on a $96^3$ grid the ordered family is stiffer by
+$+0.0698\pm0.0657$ in specific stiffness, a paired $t$ of $3.68$ against a
+critical value of $2.20$, with a \SI{95}{\percent} interval of
+$[+0.028,+0.112]$. In ratio that is
+$(E/\bar\rho)_{\text{ordered}}/(E/\bar\rho)_{\text{Null B}}=1.17$, an effect
+of some \SI{17}{\percent}.
 
-The point estimate nonetheless drifts upward as the grid is refined, the
-ratio $(E/\bar\rho)_{\text{ordered}}/(E/\bar\rho)_{\text{Null B}}$ running
-$1.003$, $1.014$, $1.080$, while the scatter stays near $0.03$ throughout. The
-drift is therefore in the mean and not in the noise, and we report it rather
-than quoting the coarsest grid. Two readings are consistent with it. A plate
+This reverses what a smaller sample showed, and the reversal is worth
+recording. Over the five seeds we ran first, the same comparison gave
+$+0.0005\pm0.0297$ ($t=0.04$), a ratio of $1.00$, and we had read it as the
+effect failing to transfer. It was an artefact of the sample: at thirteen
+seeds the same $48^3$ grid returns $1.086$. The per-seed scatter in these
+networks is large, the standard deviation of the ratio being $0.16$ at
+$96^3$, so five seeds could not have resolved an effect of this size.
+
+Voxel truncation does not explain it, and the two grids bracket it. A plate
 thinner than one voxel is rasterised one voxel thick rather than dropped,
-which inflates its stiffness; the unresolved mass fraction falls from
-\SI{33}{\percent} to zero for Null~B across these grids but only from
-\SI{26}{\percent} to \SI{8}{\percent} for the ordered family, so at $96^3$ the
-ordered family is the only one still carrying thickened plates and part of the
-\SI{8}{\percent} may be that artefact. It may equally be a small real effect.
-Three seeds cannot separate the two, and we do not claim to.
+which inflates its stiffness, so the worse-resolved family is flattered. At
+$48^3$ that is Null~B, which carries \SI{33.5}{\percent} of its mass in
+sub-voxel plates against \SI{27.0}{\percent} for the ordered family, biasing
+the ratio \emph{down}; at $96^3$ it is the ordered family, \SI{7.8}{\percent}
+against zero, biasing it \emph{up}. The two grids therefore err in opposite
+directions, and both exceed unity: $1.086$ and $1.172$. Whatever the residual
+truncation does, it cannot move the plate effect to zero.
 
-What the experiment does bound is the size. Whatever the plate effect is, it
-is at most \SI{8}{\percent} at the finest grid, against \SI{220}{\percent} for
-the same null-model experiment on two-dimensional beams and
-\SI{1485}{\percent} on three-dimensional ones (\S\ref{sec:beam}). That is a
-difference of two orders of magnitude, and it is the contrast rather than the
-exact value of the plate ratio that the argument below rests on
-(Fig.~\ref{fig:threed}).
+What survives, and what the argument below rests on, is the size. The plate
+effect is \SI{17}{\percent} against \SI{220}{\percent} for the same
+null-model experiment on two-dimensional beams and \SI{1485}{\percent} on
+three-dimensional ones (\S\ref{sec:beam}). Member dimension does not switch
+the mechanism off; it attenuates it, by a factor of roughly $20$ against 2D
+beams and $90$ against 3D ones (Fig.~\ref{fig:threed}).
 
 \paragraph{Why}
 We suggest the difference lies in the dimension of the members themselves,
@@ -800,7 +806,11 @@ structure stretches or bends. In three dimensions the same wall is a
 \emph{two-dimensional} plate. It spans its cell in both in-plane directions
 and carries load around any weak patch within itself, so the solid phase stays
 richly connected however the thicknesses are arranged, and the spanning
-backbone that drives the 2D effect has no counterpart.
+backbone that drives the 2D effect is weakened rather than abolished. On that
+reading the attenuation is a matter of degree: a plate is a redundant load
+path in a way a strut is not, so arranging the thick material well buys less,
+but it does not buy nothing. The measured \SI{17}{\percent} against
+\SI{220}{\percent} is what that costs.
 
 That reading makes a sharp prediction: the effect should \emph{reappear} in
 three dimensions for beam-based networks, whose members are one-dimensional
@@ -811,8 +821,8 @@ tests it.
 \centering
 \includegraphics[width=\textwidth]{fig_threed}
 \caption{The null-model experiment in three dimensions.
-(a) Specific stiffness at matched density; no grid resolves a significant
-difference between the families.
+(a) Specific stiffness at matched density, by family and voxel grid;
+twelve paired seeds at $96^3$ separate the families at $t=3.68$.
 (b) The control: contact degree matched to \SI{1.8}{\percent}.
 (c) The same ratio in two and three dimensions. A two-dimensional member is
 a strut, and one ligament is the whole of its link; a three-dimensional
@@ -872,7 +882,8 @@ strongest exactly where the beam model is most trustworthy, which is the
 opposite of what an idealisation artefact would do. Nor does it depend on the grip condition:
 replacing the clamped loaded faces by free-sided ones moves the 3D median from
 $25$ to $34$ over five seeds at $\rhob=0.03$, in the same direction. Against the plate networks of
-Section~\ref{sec:threed}, bounded at \SI{8}{\percent}, the contrast is unambiguous:
+Section~\ref{sec:threed}, which attenuate the same effect to \SI{17}{\percent},
+the contrast is unambiguous:
 what decides the effect is the dimension of the members, not of the space.
 
 \paragraph{Mechanism}
@@ -1168,10 +1179,14 @@ on the purely geometric descriptor $\varphi_c$. Mean ligament length varies by
 which the intervention is designed to break. No experiments have been
 performed.
 
-The 3D results carry their own caveats. The plate comparison is defensible at
-one operating point only, $\rhob\simeq0.36$, because below it the two families
+The 3D results carry their own caveats. The plate comparison is made at one
+operating point only, $\rhob\simeq0.36$, because below it the two families
 differ in contact degree by \SIrange{8}{13}{\percent} and the voxel grid
-truncates the thickness distribution unevenly. In the beam construction the
+truncates the thickness distribution unevenly; whether the attenuation we
+measure there holds at lower density is untested. The plate effect is also
+the one result here that a small sample misread: five seeds gave a ratio of
+$1.00$ and twelve gave $1.17$, so the per-seed scatter in these networks
+warrants more seeds than intuition suggests. In the beam construction the
 members are not uniformly slender: at the highest densities the $95$th
 percentile of $\tau/\ell$ approaches unity, where a beam idealisation is
 strained. The ratio is flat across the whole density range and shows no trend
@@ -1219,11 +1234,11 @@ the same descriptor $s$ predicts it ($r=+0.76$ to $+0.86$).
 ($r=-0.91$), which establishes it causally. The design rule is to put the
 material on the spans; the published age-based schedule already approximates
 it.
-\item The effect all but disappears for plate-based networks in three
-dimensions: at matched density and matched contact degree no grid from
-$48^3$ to $96^3$ resolves a significant difference, and the effect is
-bounded at \SI{8}{\percent} against \SI{220}{\percent} for the same
-experiment on two-dimensional beams. We attribute this to the dimension of
+\item Plate-based networks in three dimensions attenuate the effect rather
+than removing it: at matched density and matched contact degree the
+ordered family is stiffer by \SI{17}{\percent} over twelve paired seeds
+($t=3.68$), against \SI{220}{\percent} for the same experiment on
+two-dimensional beams. We attribute the attenuation to the dimension of
 the members --- a two-dimensional plate routes load
 around a weak patch within itself, while a one-dimensional ligament is the
 whole of its link in the graph.

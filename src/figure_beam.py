@@ -174,7 +174,7 @@ for dim, col, lab in ((2, C_2D, "2D beams"), (3, C_3D, "3D beams")):
     ax.plot(rts, med, "o-", color=col, lw=1.9, ms=5, label=lab, zorder=4)
     ax.fill_between(rts, q1, q3, color=col, alpha=0.16, lw=0, zorder=2)
 ax.axhline(PLATE_RATIO, color=C_PLATE, lw=1.8, ls="--", zorder=3,
-           label="3D plates (1.08)")
+           label="3D plates (1.17)")
 ax.axhline(1.0, color="#bbb", lw=0.9, ls=":", zorder=1)
 ax.set_xscale("log")
 ax.set_yscale("log")
