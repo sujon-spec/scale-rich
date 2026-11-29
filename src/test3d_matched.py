@@ -28,7 +28,7 @@ T = 150
 ALPHA = 0.5
 TARGET = 0.36
 SEEDS = [0, 1, 2, 3, 4]
-GRIDS = [48, 64]
+GRIDS = [48, 64, 96]   # 96 added to bound the voxel-truncation objection
 
 
 def match(builder, target, lo=0.01, hi=0.35, it=14):
@@ -70,8 +70,8 @@ def main():
                 for N in GRIDS:
                     if (name, seed, N) in done:
                         continue
-                    if N == 64 and seed > 2:
-                        continue                 # finer grid on a subset only
+                    if N >= 64 and seed > 2:
+                        continue                 # finer grids on a subset only
                     row = {"family": name, "seed": seed, "N": N, "T": T,
                            "alpha": ALPHA, "tau0": tau0, "rho_true": net.rho,
                            "n_plates": net.n_plates}
