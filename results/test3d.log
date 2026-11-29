@@ -57,3 +57,5 @@ done in 1755 s
   ordered  seed 12 N=48  rho=0.3555 Z3=6.80  E=0.19300 E/rho=0.5430  thin 25%  (51s)
   ordered  seed 12 N=96  rho=0.3555 Z3=6.80  E=0.20508 E/rho=0.5769  thin 7%  (519s)
   nullB    seed 12 N=48  rho=0.3639 Z3=6.86  E=0.16055 E/rho=0.4412  thin 29%  (32s)
+  nullB    seed 12 N=96  rho=0.3639 Z3=6.86  E=0.15687 E/rho=0.4311  thin 0%  (274s)
+done in 1002 s
