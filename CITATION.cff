@@ -27,12 +27,24 @@ references:
     authors:
       - family-names: Both
         given-names: Csaba
+      - family-names: Chen
+        given-names: Andrew Yen-Jong
+      - family-names: Gao
+        given-names: Ting-Ting
+      - family-names: Mooij
+        given-names: Niek
+      - family-names: Charara
+        given-names: Mohammad
+      - family-names: Wadhwa
+        given-names: Jayna
+      - family-names: Portela
+        given-names: Carlos M.
       - family-names: Barabási
         given-names: Albert-László
     journal: Nature
     volume: 659
     start: 345
-    end: 352
+    end: 356
     year: 2026
     doi: 10.1038/s41586-026-11191-2
     notes: "The published generator used unmodified under its MIT licence."

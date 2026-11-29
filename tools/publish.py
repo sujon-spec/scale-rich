@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SLUG = "sujondtu/scale-rich"
+SLUG = "sujon-spec/scale-rich"
 TAG = "v1.0.0"
 
 
