@@ -1,0 +1,21 @@
+    50/840  25s, ~391s left  [c=1.00 a=0.5 rho=0.33]
+   100/840  59s, ~435s left  [c=1.00 a=0.7 rho=0.25]
+   150/840  230s, ~1058s left  [c=0.75 a=0.5 rho=0.18]
+D:\Claude Code\scale-rich\src\framesolver.py:249: MatrixRankWarning: Matrix is exactly singular
+  u[free] = spla.spsolve(Kff.tocsc(), rhs)
+   200/840  535s, ~1711s left  [c=0.75 a=0.7 rho=0.12]
+resuming: 235 done
+   250/840  100s, ~2   250/840  91s, ~215s left  [c=0.5   300/840  418s, ~752s left  [c=0.50 a=0.5 rho=0.42]
+D:\Claude Code\scale-rich\src\framesolver.py:249: MatrixRankWarning: Matrix is exactly singular
+  u[free] = spla.spsolve(Kff.tocsc(), rhs)
+   350/840  701s, ~982s left  [c=0.50 a=0.7 rho=0.33]
+   400/840  1004s, ~1104s left  [c=0.25 a=0.5 rho=0.25]
+   450/840  1266s, ~1097s left  [c=0.25 a=0.7 rho=0.18]
+   500/840  1557s, ~1059s left  [c=0.00 a=0.5 rho=0.12]
+   550/840  1816s, ~958s left  [c=0.00 a=0.7 rho=0.08]
+   600/840  2191s, ~876s left  [c=0.00 a=0.7 rho=0.42]
+   650/840  2597s, ~759s left  [c=-0.50 a=0.5 rho=0.33]
+   700/840  2964s, ~593s left  [c=-0.50 a=0.7 rho=0.25]
+   750/840  3365s, ~404s left  [c=-1.00 a=0.5 rho=0.18]
+   800/840  3736s, ~187s left  [c=-1.00 a=0.7 rho=0.12]
+done in 4090 s

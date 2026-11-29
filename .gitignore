@@ -1,0 +1,29 @@
+# The published generator is MIT but is someone else's work and is fetched
+# separately -- see README.md
+upstream/
+
+# Figures are regenerated from results/*.jsonl by the figure scripts; the
+# versions that appear in the paper are tracked under paper/figs/
+results/*.png
+
+# Superseded drafts, kept locally
+manuscript.md
+ordered-scales.html
+results_run.log
+
+# LaTeX build products
+paper/*.aux
+paper/*.log
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.blg
+paper/*.out
+paper/*.spl
+paper/*.synctex.gz
+paper/*.toc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

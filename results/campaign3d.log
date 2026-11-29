@@ -1,0 +1,38 @@
+  ordered   a=0.5 rho*=0.20 seed 0  rho=0.1940 E=0.02723  4910 its  38s  thin-mass 51%
+  ordered   a=0.5 rho*=0.20 seed 1  rho=0.1895 E=0.03154  5340 its  52s  thin-mass 48%
+  ordered   a=0.5 rho*=0.20 seed 2  rho=0.1869 E=0.02750  5860 its  60s  thin-mass 54%
+  ordered   a=0.5 rho*=0.20 seed 3  rho=0.1876 E=0.02573  5778 its  69s  thin-mass 53%
+  shuffled  a=0.5 rho*=0.20 seed 0  rho=0.2051 E=0.02492  2855 its  32s  thin-mass 62%
+  shuffled  a=0.5 rho*=0.20 seed 1  rho=0.1748 E=0.03967  3020 its  31s  thin-mass 80%
+  shuffled  a=0.5 rho*=0.20 seed 2  rho=0.1868 E=0.04589  2836 its  34s  thin-mass 79%
+  shuffled  a=0.5 rho*=0.20 seed 3  rho=0.1642 E=0.01934  4043 its  46s  thin-mass 91%
+  ordered   a=0.5 rho*=0.26 seed 0  rho=0.2563 E=0.05830  2072 its  27s  thin-mass 36%
+  ordered   a=0.5 rho*=0.26 seed 1  rho=0.2507 E=0.05697  3390 its  32s  thin-mass 41%
+  ordered   a=0.5 rho*=0.26 seed 2  rho=0.2478 E=0.05745  2624 its  31s  thin-mass 48%
+  ordered   a=0.5 rho*=0.26 seed 3  rho=0.2451 E=0.04825  4310 its  55s  thin-mass 45%
+  shuffled  a=0.5 rho*=0.26 seed 0  rho=0.2583 E=0.05119  3594 its  47s  thin-mass 57%
+  shuffled  a=0.5 rho*=0.26 seed 1  rho=0.2377 E=0.08366  3423 its  48s  thin-mass 66%
+  shuffled  a=0.5 rho*=0.26 seed 2  rho=0.2415 E=0.08750  1500 its  21s  thin-mass 65%
+  shuffled  a=0.5 rho*=0.26 seed 3  rho=0.2182 E=0.06057  1531 its  20s  thin-mass 77%
+  ordered   a=0.5 rho*=0.33 seed 0  rho=0.3315 E=0.09247  2392 its  39s  thin-mass 32%
+  ordered   a=0.5 rho*=0.33 seed 1  rho=0.3092 E=0.08183  3354 its  51s  thin-mass 33%
+  ordered   a=0.5 rho*=0.33 seed 2  rho=0.3059 E=0.08777  3141 its  54s  thin-mass 38%
+  ordered   a=0.5 rho*=0.33 seed 3  rho=0.3021 E=0.08095  2702 its  44s  thin-mass 32%
+  shuffled  a=0.5 rho*=0.33 seed 0  rho=0.3206 E=0.08753  1449 its  26s  thin-mass 50%
+  shuffled  a=0.5 rho*=0.33 seed 1  rho=0.2994 E=0.12900  1111 its  19s  thin-mass 55%
+  shuffled  a=0.5 rho*=0.33 seed 2  rho=0.3000 E=0.11767  1255 its  21s  thin-mass 53%
+  shuffled  a=0.5 rho*=0.33 seed 3  rho=0.2791 E=0.07925  1121 its  17s  thin-mass 59%
+  ordered   a=0.5 rho*=0.40 seed 0  rho=0.3951 E=0.14105  1727 its  33s  thin-mass 23%
+  ordered   a=0.5 rho*=0.40 seed 1  rho=0.3690 E=0.11934  2094 its  40s  thin-mass 25%
+  ordered   a=0.5 rho*=0.40 seed 2  rho=0.3593 E=0.12958  1755 its  34s  thin-mass 26%
+  ordered   a=0.5 rho*=0.40 seed 3  rho=0.3372 E=0.12176  1469 its  27s  thin-mass 31%
+  shuffled  a=0.5 rho*=0.40 seed 0  rho=0.4125 E=0.15499  731 its  15s  thin-mass 32%
+  shuffled  a=0.5 rho*=0.40 seed 1  rho=0.3920 E=0.19833  853 its  20s  thin-mass 41%
+  shuffled  a=0.5 rho*=0.40 seed 2  rho=0.3506 E=0.13735  807 its  16s  thin-mass 38%
+  shuffled  a=0.5 rho*=0.40 seed 3  rho=0.3462 E=0.12897  1502 its  31s  thin-mass 47%
+  --- resolution control at N=64 ---
+  ordered   N=64 seed 0  rho=0.2563 E=0.06273 (141s)
+  ordered   N=64 seed 1  rho=0.2507 E=0.06283 (305s)
+  shuffled  N=64 seed 0  rho=0.2583 E=0.05817 (106s)
+  shuffled  N=64 seed 1  rho=0.2377 E=0.09403 (140s)
+done in 1996 s

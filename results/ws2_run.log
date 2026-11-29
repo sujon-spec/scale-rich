@@ -1,0 +1,21 @@
+[A] convergence with number of ligaments
+    T= 100 tau0=0.0346 rho=0.198  Emin=0.009911 Emax=0.0857  aniso=0.119 +- 0.069
+    T= 200 tau0=0.0292 rho=0.191  Emin=0.01113 Emax=0.07932  aniso=0.146 +- 0.083
+    T= 400 tau0=0.0265 rho=0.193  Emin=0.01208 Emax=0.07439  aniso=0.169 +- 0.087
+    T= 700 tau0=0.0238 rho=0.188  Emin=0.01296 Emax=0.06837  aniso=0.193 +- 0.080
+    T=1000 tau0=0.0238 rho=0.197  Emin=0.01439 Emax=0.07156  aniso=0.205 +- 0.080
+[B] ordered vs Null A vs Null B at matched density
+    tau0[ordered] = 0.0265
+    tau0[nullA] = 0.0482
+    tau0[nullB] = 0.0564
+    ordered  rho=0.192  Emin/rho=0.07402  Emax/rho=0.3612  aniso=0.216 +- 0.092
+    nullA    rho=0.198  Emin/rho=0.0395  Emax/rho=0.1141  aniso=0.383 +- 0.145
+    nullB    rho=0.211  Emin/rho=0.04083  Emax/rho=0.1268  aniso=0.378 +- 0.203
+[C] alpha sweep, ordered vs Null B, matched density
+    a=0.0  ordered: rho=0.203 aniso=0.387 Emax/rho=0.1767 |  nullB: rho=0.203 aniso=0.387 Emax/rho=0.1767
+    a=0.3  ordered: rho=0.197 aniso=0.278 Emax/rho=0.2936 |  nullB: rho=0.194 aniso=0.305 Emax/rho=0.1387
+    a=0.5  ordered: rho=0.193 aniso=0.169 Emax/rho=0.3854 |  nullB: rho=0.208 aniso=0.262 Emax/rho=0.1438
+    a=0.7  ordered: rho=0.193 aniso=0.136 Emax/rho=0.4898 |  nullB: rho=0.192 aniso=0.247 Emax/rho=0.1134
+    a=0.9  ordered: rho=0.196 aniso=0.106 Emax/rho=0.5674 |  nullB: rho=0.154 aniso=0.205 Emax/rho=0.09145
+
+wrote results/ws2.json  (586 s)

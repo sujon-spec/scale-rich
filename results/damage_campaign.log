@@ -1,0 +1,16 @@
+D:\Claude Code\scale-rich\src\framesolver.py:249: MatrixRankWarning: Matrix is exactly singular
+  u[free] = spla.spsolve(Kff.tocsc(), rhs)
+    20/240  84s elapsed, ~919s left  [ordered a=0.3 rho=0.30]
+    40/240  179s elapsed, ~897s left  [ordered a=0.5 rho=0.30]
+    60/240  286s elapsed, ~857s left  [ordered a=0.7 rho=0.30]
+    80/240  358s elapsed, ~715s left  [nullA a=0.3 rho=0.30]
+   100/240  431s elapsed, ~604s left  [nullA a=0.5 rho=0.30]
+   120/240  509s elapsed, ~509s left  [nullA a=0.7 rho=0.30]
+   140/240  685s elapsed, ~490s left  [nullB a=0.3 rho=0.30]
+resuming: 149 done
+   160/240  114s elapsed, ~57s left  [nullB a=0.5 rho=0.30]
+   180/240  313s elapsed, ~104s left  [nullB a=0.7 rho=0.30]
+   200/240  466s elapsed, ~93s left  [reversed a=0.3 rho=0.30]
+   220/240  624s elapsed, ~57s left  [reversed a=0.5 rho=0.30]
+   240/240  829s elapsed, ~0s left  [reversed a=0.7 rho=0.30]
+done in 829 s

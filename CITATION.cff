@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the paper below."
+title: "Ordering of scales, not breadth of scales, selects the deformation mechanism in network metamaterials"
+abstract: >-
+  Code, raw per-specimen records and manuscript source for a study separating
+  the breadth of scales in scale-rich network metamaterials from the
+  correlation between them, using null models that hold the thickness
+  multiset, nucleation configuration and connectivity fixed.
+authors:
+  - family-names: Sujon
+    given-names: Abu Shaid
+    affiliation: >-
+      Department of Mechanical and Production Engineering, Islamic University
+      of Technology, Gazipur, Bangladesh
+year: 2026
+license: MIT
+keywords:
+  - architected materials
+  - mechanical metamaterials
+  - network materials
+  - bending-dominated
+  - stretching-dominated
+  - Maxwell counting
+references:
+  - type: article
+    title: "Scale-rich network-based metamaterials"
+    authors:
+      - family-names: Both
+        given-names: Csaba
+      - family-names: Barabási
+        given-names: Albert-László
+    journal: Nature
+    volume: 659
+    start: 345
+    end: 352
+    year: 2026
+    doi: 10.1038/s41586-026-11191-2
+    notes: "The published generator used unmodified under its MIT licence."

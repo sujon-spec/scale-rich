@@ -1,0 +1,17 @@
+    40/576  25s, ~334s left  [by_age a=0.5 rho=0.33]
+    80/576  55s, ~338s left  [by_age a=0.7 rho=0.25]
+   120/576  202s, ~767s left  [random a=0.5 rho=0.18]
+D:\Claude Code\scale-rich\src\framesolver.py:249: MatrixRankWarning: Matrix is exactly singular
+  u[free] = spla.spsolve(Kff.tocsc(), rhs)
+   160/576  465s, ~1208s left  [random a=0.7 rho=0.12]
+   200/576  740s, ~1392s left  [by_length a=0.5 rho=0.08]
+   240/576  983s, ~1377s left  [by_length a=0.5 rho=0.42]
+   280/576  1198s, ~1267s left  [by_length a=0.7 rho=0.33]
+   320/576  1451s, ~1161s left  [anti_length a=0.5 rho=0.25]
+   360/576  1682s, ~1009s left  [anti_length a=0.7 rho=0.18]
+   400/576  2031s, ~894s left  [by_degree a=0.5 rho=0.12]
+   440/576  2250s, ~696s left  [by_degree a=0.7 rho=0.08]
+   480/576  2455s, ~491s left  [by_degree a=0.7 rho=0.42]
+   520/576  2718s, ~293s left  [anti_degree a=0.5 rho=0.33]
+   560/576  3102s, ~89s left  [anti_degree a=0.7 rho=0.25]
+done in 3394 s

@@ -1,0 +1,43 @@
+[A] specimen-size study: does the notch control failure?
+    T= 400 seed 0  a/W=0.0  F=0.004476  retention=1.000  n@peak=9
+    T= 400 seed 0  a/W=0.3  F=0.004387  retention=0.980  n@peak=7
+    T= 400 seed 0  a/W=0.5  F=0.004147  retention=0.926  n@peak=6
+    T= 400 seed 1  a/W=0.0  F=0.001093  retention=1.000  n@peak=6
+    T= 400 seed 1  a/W=0.3  F=0.001071  retention=0.979  n@peak=11
+    T= 400 seed 1  a/W=0.5  F=0.0006824  retention=0.624  n@peak=6
+    T= 800 seed 0  a/W=0.0  F=0.004532  retention=1.000  n@peak=20
+    T= 800 seed 0  a/W=0.3  F=0.00451  retention=0.995  n@peak=17
+    T= 800 seed 0  a/W=0.5  F=0.004367  retention=0.964  n@peak=28
+    T= 800 seed 1  a/W=0.0  F=0.002473  retention=1.000  n@peak=6
+    T= 800 seed 1  a/W=0.3  F=0.002447  retention=0.989  n@peak=5
+    T= 800 seed 1  a/W=0.5  F=0.001724  retention=0.697  n@peak=7
+    T=1200 seed 0  a/W=0.0  F=0.003834  retention=1.000  n@peak=34
+    T=1200 seed 0  a/W=0.3  F=0.003638  retention=0.949  n@peak=32
+D:\Claude Code\scale-rich\src\framesolver.py:249: MatrixRankWarning: Matrix is exactly singular
+  u[free] = spla.spsolve(Kff.tocsc(), rhs)
+    T=1200 seed 0  a/W=0.5  F=0.003586  retention=0.935  n@peak=33
+    T=1200 seed 1  a/W=0.0  F=0.001971  retention=1.000  n@peak=35
+    T=1200 seed 1  a/W=0.3  F=0.002164  retention=1.098  n@peak=51
+    T=1200 seed 1  a/W=0.5  F=0.001183  retention=0.600  n@peak=30
+[B] family comparison, T=1200, a/W=0.5
+    tau0[ordered] = 0.0230
+    ordered  seed 0  rho=0.199 F_plain=0.003834 F_notch=0.003586 ret=0.935 duct=0.79 n@peak=33 spread=0.321
+    ordered  seed 1  rho=0.194 F_plain=0.001971 F_notch=0.001183 ret=0.600 duct=0.59 n@peak=30 spread=0.141
+    ordered  seed 2  rho=0.190 F_plain=0.003436 F_notch=0.000869 ret=0.253 duct=3.27 n@peak=14 spread=0.150
+    --> ordered  retention 0.596+-0.279  notched work 0.001213  post-peak 0.0006238  n@peak 26  spread 0.204
+    tau0[nullA] = 0.0486
+    nullA    seed 0  rho=0.204 F_plain=0.0007032 F_notch=0.000574 ret=0.816 duct=5.97 n@peak=1 spread=0.092
+    nullA    seed 1  rho=0.201 F_plain=0.0009345 F_notch=0.0008173 ret=0.875 duct=1.19 n@peak=4 spread=0.149
+    nullA    seed 2  rho=0.207 F_plain=0.0008032 F_notch=0.000422 ret=0.525 duct=1.18 n@peak=3 spread=0.129
+    --> nullA    retention 0.739+-0.153  notched work 0.0002357  post-peak 0.0001501  n@peak 3  spread 0.123
+    tau0[nullB] = 0.0549
+    nullB    seed 0  rho=0.196 F_plain=0.0005305 F_notch=0.0004924 ret=0.928 duct=5.39 n@peak=1 spread=0.148
+    nullB    seed 1  rho=0.203 F_plain=0.0003309 F_notch=0.0001356 ret=0.410 duct=14.06 n@peak=1 spread=0.112
+    nullB    seed 2  rho=0.205 F_plain=0.0008983 F_notch=0.000252 ret=0.281 duct=3.81 n@peak=1 spread=0.004
+    --> nullB    retention 0.539+-0.280  notched work 0.0001602  post-peak 0.00014  n@peak 1  spread 0.088
+[C] alpha sweep at T=800, a/W=0.5
+    a=0.3  ordered ret=0.762 npeak=7 spread=0.145 | nullB ret=0.751 npeak=1 spread=0.128
+    a=0.5  ordered ret=0.830 npeak=18 spread=0.241 | nullB ret=0.914 npeak=2 spread=0.051
+    a=0.7  ordered ret=0.914 npeak=26 spread=0.204 | nullB ret=0.674 npeak=2 spread=0.185
+
+wrote results/ws3.json  (1505 s)
