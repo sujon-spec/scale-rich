@@ -56,8 +56,8 @@ Investigation, Writing -- original draft, Writing -- review \& editing}
 \begin{abstract}
 Scale-rich metamaterials span orders of magnitude in ligament thickness,
 length and connectivity, and their performance has been attributed to that
-breadth of scales. We show that breadth is not the operative variable. In the
-generative model all three are slaved to one growth clock, so the three
+breadth. We show that breadth is not the operative variable. In the
+generative model all three follow one growth clock, so the three
 reported power laws are projections of a single schedule, not independent
 degrees of freedom. We separate them with network-science null models that
 hold the thickness multiset, the nucleation configuration, the generative rule
@@ -173,7 +173,16 @@ Four families are used, all at $T=400$ ligaments in a unit square:
 \begin{itemize}
 \item \textbf{ordered} --- the published schedule, $\tau_t=\tau_0 t^{-\alpha}$.
 \item \textbf{Null A} --- the thickness array is permuted before growth. The
-thickness multiset is identical to the last bit; nucleation sites are redrawn.
+thickness array handed to the generator is identical to the last bit, being a
+permutation of it; nucleation sites are redrawn. The \emph{realized} member
+thicknesses are not quite identical, because the generator clips a ligament's
+thickness to the cell it divides and the redrawn sites present different
+cells. Measured member by member on a matched pair at $\alpha=0.5$: the member
+count is the same, more than \SI{90}{\percent} of thicknesses agree exactly,
+the total thickness agrees to \SI{0.02}{\percent} and the thickest member is
+unchanged, while the thinnest members differ by up to \SI{10.7}{\percent}
+relatively. We report this rather than describing the realized multiset as
+identical.
 \item \textbf{Null B} --- the ordered run's nucleation configuration
 $(x,y,\theta)$ is replayed with a permuted thickness array. Sites and angles
 are held exactly; only the assignment of scales to sites changes. Degree drifts
@@ -387,6 +396,28 @@ Null B  & $2.09\pm0.05$ & $2.08\pm0.05$ & $2.09\pm0.06$ & --- & ---\\
 At $\alpha=0.9$ the ordered and Null A families differ by $0.81$ in the
 exponent, roughly eight standard errors, with connectivity identical to
 \SI{1.7}{\percent} (Fig.~\ref{fig:main}b,d).
+
+\paragraph{Breadth is varied, and it is not what decides}
+The permutation axis holds breadth fixed, but the design is not a permutation
+study alone: $\alpha$ is a breadth knob. The schedule
+$\tau_t=\tau_0t^{-\alpha}$ makes the ratio of the largest ligament thickness
+to the smallest exactly $T^{\alpha}$, independent of $\tau_0$, so breadth runs
+from $1.8\times$ at $\alpha=0.1$ to $220\times$ at $\alpha=0.9$, a factor of
+$121$ across the sweep. Because permutation preserves the multiset, breadth is
+matched across families at every $\alpha$. Table~\ref{tab:exponents} is
+therefore a factorial of ordering against breadth with breadth controlled, not
+a one-dimensional comparison.
+
+Read that way it answers the question the title asks. If breadth set the
+mechanism, broadening the distribution would move every family the same way.
+It does not. Weighting each condition by the precision of its exponent, the
+response to breadth is $\mathrm{d}n/\mathrm{d}\alpha=-0.82\pm0.09$ for the
+ordered family and $+0.18\pm0.09$ for Null~A, an interaction of
+$-1.01\pm0.13$ ($t=-7.8$). Broadening the thickness distribution by two orders
+of magnitude moves the ordered family $0.66$ toward the stretching limit and
+the decorrelated family $0.15$ the other way. Breadth alone therefore does not
+determine the deformation mechanism: the sign of its effect is set by the
+ordering.
 
 \begin{figure}[htbp]
 \centering
