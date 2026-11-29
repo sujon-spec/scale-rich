@@ -149,6 +149,15 @@ network. We then ask what happens to the deformation mechanism.
 \section{Methods}
 \label{sec:methods}
 
+The generators, solvers, campaign drivers and analysis code used here were
+developed with AI assistance (Anthropic's Claude). Nothing is taken on
+trust: every solver and generator is accompanied by an executable
+verification suite that tests it against closed-form or analytically known
+results, the outcomes of which are reported in the subsections below, and
+all suites are released with the code. The author is responsible for the
+study design, for the verification, and for the interpretation of every
+result reported.
+
 \subsection{Networks and controls}
 
 Networks are generated with the published SR generator~\cite{Both2026}, used
@@ -1175,16 +1184,12 @@ paper.
 \section*{Declaration of generative AI and AI-assisted technologies in
 the manuscript preparation process}
 
-During the preparation of this work the author used Anthropic's Claude to
-assist with developing the simulation and analysis code, running and
-summarising the numerical campaigns, preparing the figures, and drafting and
-editing the manuscript. The study design, the scientific claims and their
-interpretation are the author's own. Every solver and generator used here is
-accompanied by an executable verification suite against closed-form or
-analytically known results, reported in \S\ref{sec:methods} and released with
-the code, and all reported results were checked against those suites. The
-author reviewed and edited the content and takes full responsibility for the
-content of the published article.
+During the preparation of this work the author used Anthropic's Claude in
+order to draft and edit the text of the manuscript. After using this tool the
+author reviewed and edited the content as needed and takes full
+responsibility for the content of the published article. The use of the same
+tool in developing the computational work is described in
+\S\ref{sec:methods}.
 
 \section*{Funding}
 
@@ -1197,9 +1202,11 @@ All generation, solver, damage and analysis code, the seven verification
 suites, and one JSON record per specimen for every campaign --- including the
 specimens that failed, which carry an error field and are excluded by the
 analysis scripts rather than deleted --- are available at
-% REPLACE with the repository URL once it is pushed; do not submit with this
-% placeholder in place.
-\texttt{[repository URL]}. The repository also contains the
+\url{https://github.com/sujondtu/scale-rich}, with an archived snapshot
+deposited at Zenodo under
+% ADD the Zenodo DOI once the release is archived. Do not submit until the
+% repository is public AND this DOI resolves.
+\texttt{[Zenodo DOI]}. The repository also contains the
 manuscript source and the scripts that regenerate every figure and table from
 those records. The upstream scale-rich generator~\cite{Both2026} is used
 unmodified under its MIT licence and is fetched separately rather than
