@@ -1,19 +1,31 @@
-%% Journal submission format: Elsevier (elsarticle), single-column preprint.
-%% Target: Journal of the Mechanics and Physics of Solids / Int. J. Mech. Sci.
-%% Compile:  latexmk -pdf manuscript.tex
+%% Ordering of scales, not breadth of scales, selects the deformation
+%% mechanism in network metamaterials.
+%%
+%% Elsevier elsarticle format (IJMS, JMPS, EML, Thin-Walled Structures).
+%% Compile with pdflatex + bibtex, or upload the whole folder to Overleaf.
+%%
+%% Before submission:
+%%   * the funding statement and the generative-AI declaration are the
+%%     author's to confirm
+%%   * the data availability statement holds a [repository URL] placeholder
+%%   * switch [preprint] to [review] or [final,5p] if the journal asks
+
 \documentclass[preprint,12pt]{elsarticle}
 
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{siunitx}
+\usepackage{xcolor}
 \usepackage[section]{placeins}
-\usepackage{url}
-
-\journal{Journal of the Mechanics and Physics of Solids}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\graphicspath{{figures/}}
+\sisetup{range-phrase=--,range-units=single}
 
 \newcommand{\rhob}{\bar{\rho}}
 \newcommand{\rs}{\rho_s}
+
+\journal{International Journal of Mechanical Sciences}
 
 \begin{document}
 
@@ -22,11 +34,11 @@
 \title{Ordering of scales, not breadth of scales, selects the deformation
 mechanism in network metamaterials}
 
-\author[iut]{A.~S.~Sujon\corref{cor1}}
+\author[a]{Md Abu Shaid Sujon\corref{cor1}}
 \ead{sujon@iut-dhaka.edu}
 \cortext[cor1]{Corresponding author.}
-\address[iut]{Department of Mechanical and Production Engineering, Islamic
-University of Technology, Board Bazar, Gazipur 1704, Bangladesh}
+\affiliation[a]{organization={Department of Mechanical and Production Engineering, Islamic University of Technology},
+  city={Gazipur}, postcode={1704}, country={Bangladesh}}
 
 \begin{abstract}
 Scale-rich metamaterials achieve orders-of-magnitude heterogeneity in ligament
@@ -61,24 +73,11 @@ null-model experiment to three dimensions shows that what matters is the
 dimension of the members rather than of the space: for plate-based networks
 the effect vanishes (ratio $1.00$), while for beam-based networks built from
 the same cut it returns and is larger than in two dimensions (median ratio
-$15.9$ against $5.2$, all $140$ matched pairs in the same direction). The
+$15.8$ against $5.2$, all $140$ matched pairs in the same direction). The
 mechanism is a spanning backbone of thick members, not longer members. The
 design rule that follows is independent of connectivity and costs nothing in
 mass: put the material on the spans.
 \end{abstract}
-
-\begin{highlights}
-\item Null models separate breadth of scales from ordering of scales at fixed
-connectivity
-\item Only the ordering moves the density-scaling exponent, from $n=1.44$ to
-$n=2.25$
-\item Connectivity varies under \SI{1.7}{\percent}, so Maxwell counting is
-not sufficient
-\item One descriptor gives $n=3-2s$ over $s=0.01$ to $1.00$ with no fitted
-constants
-\item The effect returns for 3D beams but not 3D plates: member dimension
-decides
-\end{highlights}
 
 \begin{keyword}
 architected materials \sep mechanical metamaterials \sep network materials \sep
@@ -361,7 +360,7 @@ exponent, roughly eight standard errors, with connectivity identical to
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/main.png}
+\includegraphics[width=\textwidth]{fig_main}
 \caption{Ordering of scales sets the deformation mechanism.
 (a) $E$ against $\rhob$ at $\alpha=0.7$, with fitted exponents.
 (b) Only the ordered family responds to $\alpha$.
@@ -475,7 +474,7 @@ law.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/theory.png}
+\includegraphics[width=\textwidth]{fig_theory}
 \caption{The relation $n=3-2s$.
 (a) Local exponent against stretching fraction for scale-rich networks and for
 a honeycomb and square lattice measured on the identical protocol; the solid
@@ -581,7 +580,7 @@ full statistical power is left for future work.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/crosscheck.png}
+\includegraphics[width=\textwidth]{fig_crosscheck}
 \caption{Beam idealisation against a plane-strain continuum of the identical
 geometry.
 (a) Parity over two and a half decades of modulus; dashed lines are
@@ -727,7 +726,7 @@ tests it.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/threed.png}
+\includegraphics[width=\textwidth]{fig_threed}
 \caption{The null-model experiment in three dimensions.
 (a) Specific stiffness at matched density on two grids; the families coincide.
 (b) The control: contact degree matched to \SI{1.8}{\percent}.
@@ -773,7 +772,7 @@ $3\times10^{-16}$ and reproduces the geometry bit-identically across families
 The effect returns, and it is larger than in two dimensions. Over $70$ matched
 pairs spanning $\rhob=0.005$ to $0.12$ and ten seeds, the specific stiffness
 ratio $(E/\rhob)_{\text{ordered}}/(E/\rhob)_{\text{shuffled}}$ has median
-$5.2$ (interquartile range $2.1$--$7.0$) in two dimensions and $15.9$
+$5.2$ (interquartile range $2.1$--$7.0$) in two dimensions and $15.8$
 ($6.1$--$29.7$) in three. Every one of the $140$ pairs favours the ordered
 family, so a sign test gives $p<10^{-21}$ in each dimension. The ratio is
 flat in density (Fig.~\ref{fig:beam}c) and shows no trend against the
@@ -823,7 +822,7 @@ thickness assignment  & differs & differs\\
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/beam.png}
+\includegraphics[width=\textwidth]{fig_beam}
 \caption{Beam-based scale-rich networks in two and three dimensions.
 (a) One tessellation, the thickness placed two ways; line width is member
 thickness and the thickest tenth is picked out, with its largest connected
@@ -876,7 +875,7 @@ both a small-strain scaling exponent and a nonlinear failure behaviour.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/design.png}
+\includegraphics[width=\textwidth]{fig_design}
 \caption{Mechanism and design rule.
 (a) Exponent by placement rule.
 (b) The intervention: exponent against the imposed thickness--length
@@ -993,7 +992,7 @@ ordered           & $0.323$ & $0.324$ & $0.330$\\
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/localization.png}
+\includegraphics[width=\textwidth]{fig_localization}
 \caption{Where the damage goes, at matched relative density $\rhob=0.16$.
 (a) Brittle tensile envelopes; faint lines are individual seeds.
 (b) Work absorbed to a fixed strain against density, with fitted exponents.
@@ -1008,7 +1007,7 @@ Only the last two specimens are a controlled pair.}
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\textwidth]{figs/damagemaps.png}
+\includegraphics[width=\textwidth]{fig_damagemaps}
 \caption{Damage maps at $\rhob=0.16$, at three stages of the break sequence.
 Colour is how close a surviving ligament is to breaking, open circles mark
 ligaments already broken, and the displacement is drawn to an exaggerated
@@ -1136,7 +1135,7 @@ whole of its link in the graph.
 zero-thickness construction, so that the ordered network and its permuted twin
 have bit-identical geometry and connectivity, the effect returns for
 beam-based networks in three dimensions and is \emph{larger} than in two:
-median specific-stiffness ratio $15.9$ against $5.2$, with all $140$ matched
+median specific-stiffness ratio $15.8$ against $5.2$, with all $140$ matched
 pairs favouring the ordered family. What decides the effect is the dimension
 of the members, not of the space.
 \item The mechanism is the spanning backbone, not member length. Thick
@@ -1197,6 +1196,6 @@ unmodified under its MIT licence and is fetched separately rather than
 redistributed.
 
 \bibliographystyle{elsarticle-num}
-\bibliography{refs}
+\bibliography{references}
 
 \end{document}

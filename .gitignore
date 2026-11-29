@@ -12,6 +12,15 @@ ordered-scales.html
 results_run.log
 
 # LaTeX build products
+overleaf/*.aux
+overleaf/*.log
+overleaf/*.fls
+overleaf/*.fdb_latexmk
+overleaf/*.blg
+overleaf/*.out
+overleaf/*.spl
+overleaf/*.synctex.gz
+overleaf/highlights.pdf
 paper/*.aux
 paper/*.log
 paper/*.fls
@@ -30,3 +39,4 @@ venv/
 
 # Scratch build used when a viewer holds manuscript.pdf open
 paper/manuscript_build.*
+overleaf/scale_rich_manuscript.pdf

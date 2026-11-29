@@ -248,6 +248,8 @@ fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.52, 0.005),
 
 out = os.path.join(RES, "localization.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 plt.close(fig)
 print("wrote", out)
 
@@ -326,6 +328,8 @@ cb.ax.tick_params(labelsize=8.5)
 
 out = os.path.join(RES, "damagemaps.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 plt.close(fig)
 print("wrote", out)
 

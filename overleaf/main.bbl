@@ -8,14 +8,20 @@
 \bibitem{Deshpande2001}
 V.~S. Deshpande, M.~F. Ashby, N.~A. Fleck, Foam topology: bending versus
   stretching dominated architectures, Acta Materialia 49~(6) (2001) 1035--1040.
+\newblock \href {https://doi.org/10.1016/S1359-6454(00)00379-7}
+  {\path{doi:10.1016/S1359-6454(00)00379-7}}.
 
 \bibitem{Gibson1997}
 L.~J. Gibson, M.~F. Ashby, Cellular Solids: Structure and Properties, 2nd
   Edition, Cambridge University Press, 1997.
+\newblock \href {https://doi.org/10.1017/CBO9781139878326}
+  {\path{doi:10.1017/CBO9781139878326}}.
 
 \bibitem{Berger2017}
 J.~B. Berger, H.~N.~G. Wadley, R.~M. McMeeking, Mechanical metamaterials at the
   theoretical limit of isotropic elastic stiffness, Nature 543 (2017) 533--537.
+\newblock \href {https://doi.org/10.1038/nature21075}
+  {\path{doi:10.1038/nature21075}}.
 
 \bibitem{Kumar2020}
 S.~Kumar, S.~Tan, L.~Zheng, D.~M. Kochmann, Inverse-designed spinodoid
@@ -26,6 +32,8 @@ S.~Kumar, S.~Tan, L.~Zheng, D.~M. Kochmann, Inverse-designed spinodoid
 \bibitem{Surjadi2025}
 J.~U. Surjadi, C.~M. Portela, Enabling three-dimensional architected materials
   across length scales and timescales, Nature Materials 24 (2025) 493--505.
+\newblock \href {https://doi.org/10.1038/s41563-025-02119-8}
+  {\path{doi:10.1038/s41563-025-02119-8}}.
 
 \bibitem{Both2026}
 C.~Both, A.~Y.-J. Chen, T.-T. Gao, N.~Mooij, M.~Charara, J.~Wadhwa, C.~M.

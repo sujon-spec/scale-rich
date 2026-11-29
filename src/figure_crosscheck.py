@@ -166,6 +166,8 @@ fig.suptitle(
 fig.tight_layout(rect=[0, 0, 1, 0.90])
 out = os.path.join(RES, "crosscheck.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 print("wrote", out)
 if rows:
     rr = np.array([r["ratio"] for r in rows])

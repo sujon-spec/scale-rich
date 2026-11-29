@@ -251,6 +251,8 @@ fig.text(0.085, 0.845,
     fontsize=9, ha="left", va="baseline")
 out = os.path.join(RES, "beam.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 print("wrote", out)
 for dim in (2, 3):
     v = np.array([a["E_over_rho"] / b["E_over_rho"] for a, b in paired(dim)])

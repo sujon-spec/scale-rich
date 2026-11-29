@@ -222,4 +222,6 @@ fig.suptitle(
 fig.tight_layout(rect=[0, 0.01, 1, 0.93])
 out = os.path.join(RES, "main.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 print("wrote", out, "from", len(rows), "campaign +", len(cs), "csweep specimens")

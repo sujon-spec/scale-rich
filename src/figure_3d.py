@@ -109,6 +109,8 @@ fig.suptitle(
 fig.tight_layout(rect=[0, 0, 1, 0.92])
 out = os.path.join(RES, "threed.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 print("wrote", out)
 print("  N=48 ratio %.4f   N=64 ratio %.4f"
       % (o48 / b48,

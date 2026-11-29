@@ -211,6 +211,8 @@ fig.legend(KEY_H, KEY_L, loc="lower center", ncol=3, fontsize=7.5,
 fig.tight_layout(rect=[0, 0.255, 1, 0.93])
 out = os.path.join(RES, "theory.png")
 fig.savefig(out, dpi=400, facecolor="white")
+# vector copy for the journal package; the raster one stays for previews
+fig.savefig(out[:-4] + ".pdf", facecolor="white")
 print("wrote", out)
 print("  windows: %d   RMSE vs prediction: %.3f   free fit: %.3f %+.3f s"
       % (res["N"], res["rmse"], c[0], c[1]))
