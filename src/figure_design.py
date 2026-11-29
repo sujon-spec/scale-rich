@@ -176,7 +176,7 @@ if got:
     ax.plot(gx, np.exp(c[0] + c[1] * gx), color="#333", lw=1.4, ls="--",
             label=r"$r=%.3f$" % rr, zorder=2)
     ax.set_yscale("log")
-    ax.legend(loc="upper left", ncol=2, fontsize=6.5, handlelength=1.1,
+    ax.legend(loc="upper left", ncol=2, fontsize=7.5, handlelength=1.1,
               columnspacing=1.0, borderaxespad=0.3)
 else:
     ax.text(0.5, 0.5, "damage campaign still running", ha="center",

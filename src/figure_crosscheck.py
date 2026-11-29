@@ -140,7 +140,7 @@ ax.axhline(3, color="#555", ls=":", lw=1.1)
 ax.set_ylabel(r"exponent  $n$")
 ax.set_ylim(0, 3.2)
 ax.set_title("(c)  no bias", fontsize=10, loc="left")
-ax.set_ylim(0, 3.6)
+ax.set_ylim(0, 4.3)   # headroom for the key and the paired bound
 ax.legend(loc="upper center", ncol=2, bbox_to_anchor=(0.5, 1.02),
           fontsize=7, handlelength=1.2, columnspacing=1.2)
 if fvals:
@@ -152,7 +152,7 @@ if fvals:
     res = lr - A @ cc
     s2 = float(res @ res) / max(len(lx) - 2, 1)
     se = float(np.sqrt((s2 * np.linalg.inv(A.T @ A))[1, 1]))
-    ax.text(0.5, 0.80,
+    ax.text(0.5, 0.74,
             r"paired: $\Delta n = %+.2f \pm %.2f$" % (cc[1], se),
             transform=ax.transAxes, ha="center", fontsize=6.8,
             color="#555",
