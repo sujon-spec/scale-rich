@@ -67,6 +67,19 @@ design rule that follows is independent of connectivity and costs nothing in
 mass: put the material on the spans.
 \end{abstract}
 
+\begin{highlights}
+\item Null models separate breadth of scales from ordering of scales at fixed
+connectivity
+\item Only the ordering moves the density-scaling exponent, from $n=1.44$ to
+$n=2.25$
+\item Connectivity varies under \SI{1.7}{\percent}, so Maxwell counting is
+not sufficient
+\item One descriptor gives $n=3-2s$ over $s=0.01$ to $1.00$ with no fitted
+constants
+\item The effect returns for 3D beams but not 3D plates: member dimension
+decides
+\end{highlights}
+
 \begin{keyword}
 architected materials \sep mechanical metamaterials \sep network materials \sep
 bending-dominated \sep stretching-dominated \sep Maxwell counting
@@ -1125,12 +1138,39 @@ The author declares no known competing financial interests or personal
 relationships that could have appeared to influence the work reported in this
 paper.
 
+% VERIFY BEFORE SUBMISSION: the author must confirm the funding statement and
+% that the generative-AI declaration below describes his own practice.
+\section*{Declaration of generative AI and AI-assisted technologies}
+
+During the preparation of this work the author used Anthropic's Claude to
+assist with developing the simulation and analysis code, running and
+summarising the numerical campaigns, preparing the figures, and drafting and
+editing the manuscript. The study design, the scientific claims and their
+interpretation are the author's own. Every solver and generator used here is
+accompanied by an executable verification suite against closed-form or
+analytically known results, reported in \S\ref{sec:methods} and released with
+the code, and all reported results were checked against those suites. The
+author reviewed and edited the content and takes full responsibility for the
+content of the publication.
+
+\section*{Funding}
+
+This research received no specific grant from any funding agency in the
+public, commercial or not-for-profit sectors.
+
 \section*{Data availability}
 
-All generation, solver, damage and analysis code, and the raw per-specimen
-records for every campaign, are available in the project repository. The
-upstream scale-rich generator~\cite{Both2026} is used unmodified under its MIT
-licence.
+All generation, solver, damage and analysis code, the seven verification
+suites, and one JSON record per specimen for every campaign --- including the
+specimens that failed, which carry an error field and are excluded by the
+analysis scripts rather than deleted --- are available at
+% REPLACE with the repository URL once it is pushed; do not submit with this
+% placeholder in place.
+\texttt{[repository URL]}. The repository also contains the
+manuscript source and the scripts that regenerate every figure and table from
+those records. The upstream scale-rich generator~\cite{Both2026} is used
+unmodified under its MIT licence and is fetched separately rather than
+redistributed.
 
 \bibliographystyle{elsarticle-num}
 \bibliography{refs}

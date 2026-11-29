@@ -48,3 +48,11 @@ resuming: 32 done
   ordered  rho*=0.40 seed 3     420s  Timeout: killed after 420s
   ordered  rho*=0.40 seed 4      10s  rho=0.375  E_frame=0.07399  E_cont=0.07277  ratio=1.017  (12726 elems, h=0.0103)
   nullA    rho*=0.08 seed 0      10s  rho=0.080  E_frame=0.00062  E_cont=0.00061  ratio=1.018  (14873 elems, h=0.0050)
+  nullA    rho*=0.08 seed 1      10s  rho=0.083  E_frame=0.00049  E_cont=0.00048  ratio=1.018  (15118 elems, h=0.0050)
+  nullA    rho*=0.08 seed 2       9s  rho=0.085  E_frame=0.00031  E_cont=0.00031  ratio=1.001  (15114 elems, h=0.0050)
+  nullA    rho*=0.08 seed 3      10s  rho=0.089  E_frame=0.00560  E_cont=0.00504  ratio=1.111  (15844 elems, h=0.0050)
+  nullA    rho*=0.08 seed 4      10s  rho=0.081  E_frame=0.00028  E_cont=0.00038  ratio=0.747  (14693 elems, h=0.0050)
+  nullA    rho*=0.11 seed 0      11s  rho=0.110  E_frame=0.00232  E_cont=0.00225  ratio=1.034  (16854 elems, h=0.0050)
+  nullA    rho*=0.11 seed 1      12s  rho=0.119  E_frame=0.00110  E_cont=0.00096  ratio=1.145  (17725 elems, h=0.0050)
+  nullA    rho*=0.11 seed 2      10s  rho=0.111  E_frame=0.00312  E_cont=0.00289  ratio=1.079  (16808 elems, h=0.0050)
+  nullA    rho*=0.11 seed 3      10s  rho=0.111  E_frame=0.00960  E_cont=0.00885  ratio=1.084  (17200 elems, h=0.0050)

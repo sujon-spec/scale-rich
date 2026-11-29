@@ -27,3 +27,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# Scratch build used when a viewer holds manuscript.pdf open
+paper/manuscript_build.*
