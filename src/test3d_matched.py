@@ -27,7 +27,9 @@ OUT = os.path.join(RES, "test3d.jsonl")
 T = 150
 ALPHA = 0.5
 TARGET = 0.36
-SEEDS = [0, 1, 2, 3, 4]
+# 13 seeds: with a per-seed scatter near 0.032, that is the number needed
+# to tell a real 8% difference at 96 cubed from noise around zero
+SEEDS = list(range(13))
 GRIDS = [48, 64, 96]   # 96 added to bound the voxel-truncation objection
 
 
@@ -70,8 +72,8 @@ def main():
                 for N in GRIDS:
                     if (name, seed, N) in done:
                         continue
-                    if N >= 64 and seed > 2:
-                        continue                 # finer grids on a subset only
+                    if N == 64 and seed > 2:
+                        continue                 # 64 is the midpoint only
                     row = {"family": name, "seed": seed, "N": N, "T": T,
                            "alpha": ALPHA, "tau0": tau0, "rho_true": net.rho,
                            "n_plates": net.n_plates}

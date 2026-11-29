@@ -95,6 +95,19 @@ for N in grids:
           "%s the worse resolved by %.1f points"
           % (N, 100 * max(mo, mn), who, 100 * abs(mn - mo)))
 
+            # Decision rule, fixed before the 13-seed run returned, so that
+            # the conclusion is not chosen to suit the number that arrives.
+            # At the finest grid, with a two-sided test at the 5 per cent
+            # level:
+            #   |t| above the critical value -> plates carry a small real
+            #       version of the effect, of order 8 per cent, and the
+            #       paper says so rather than reporting a bound;
+            #   |t| below it -> the effect stays bounded and the paper keeps
+            #       the present wording, with the bound tightened by n.
+            # Either outcome leaves the member-dimension argument intact,
+            # because that rests on 8 per cent against 220 and 1485, not on
+            # the plate figure being exactly zero.
+
 if len(summary) >= 2:
     ns = sorted(summary)
     print("\nAcross the grids the paired ratio moves from %.4f to %.4f, "
@@ -109,3 +122,38 @@ if len(summary) >= 2:
     print("\nTaking the least favourable grid, any true difference in "
           "specific stiffness is\nbounded at %.1f%% with 95%% confidence."
           % (100 * worst))
+
+
+# ------------------------------------------------- the decisive test
+# Student t critical values, two-sided 5 per cent, by degrees of freedom.
+TCRIT = {1: 12.71, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447,
+         7: 2.365, 8: 2.306, 9: 2.262, 10: 2.228, 11: 2.201, 12: 2.179}
+
+finest = max(grids)
+pairs = [v for k, v in by.items() if k[0] == finest
+         and "ordered" in v and "nullB" in v]
+if len(pairs) >= 3:
+    d = np.array([p["ordered"]["E_over_rho"] - p["nullB"]["E_over_rho"]
+                  for p in pairs])
+    n = len(d)
+    sd = d.std(ddof=1)
+    se = sd / np.sqrt(n)
+    t = d.mean() / se
+    tc = TCRIT.get(n - 1, 1.96)
+    rel = 100 * d.mean() / np.mean([p["nullB"]["E_over_rho"] for p in pairs])
+    print("\n" + "-" * 68)
+    print("Decisive test at the finest grid (%d cubed), %d seeds" % (finest, n))
+    print("  paired difference %+.4f +/- %.4f   t = %+.2f   critical %.2f"
+          % (d.mean(), sd, t, tc))
+    print("  95%% interval on the difference: [%+.4f, %+.4f]"
+          % (d.mean() - tc * se, d.mean() + tc * se))
+    if abs(t) > tc:
+        print("\n  SIGNIFICANT. Plate networks carry a real version of the")
+        print("  effect, about %.0f%% in specific stiffness. The paper should" % rel)
+        print("  report it as a small effect rather than as a bound, and say")
+        print("  that it is two orders of magnitude below the beam result.")
+    else:
+        print("\n  NOT SIGNIFICANT at %d seeds. The effect stays bounded;" % n)
+        print("  keep the present wording and quote the tightened interval.")
+    print("\n  Either way the member-dimension argument is untouched: it")
+    print("  rests on the contrast with 220% (2D beams) and 1485% (3D).")
