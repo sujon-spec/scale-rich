@@ -8,7 +8,9 @@
 %% Before submission:
 %%   * the funding statement and the generative-AI declaration are the
 %%     author's to confirm
-%%   * the data availability statement holds a [repository URL] placeholder
+%%   * no ORCID is set: \printorcid is suppressed below.  Add
+%%     orcid=0000-0000-0000-0000 to the \author line and delete the
+%%     suppression
 %%   * cas-dc.cls is the two-column sibling if a final-layout check is wanted
 
 \documentclass[a4paper,fleqn]{cas-sc}
@@ -62,7 +64,7 @@ reported power laws are projections of a single schedule, not independent
 degrees of freedom. We separate them with network-science null models that
 hold the thickness multiset, the nucleation configuration, the generative rule
 and the connectivity fixed, and vary only which ligament receives which
-thickness. Node connectivity then varies by under \SI{1.7}{\percent} while the
+thickness. Node connectivity then varies by only \SI{1.7}{\percent} while the
 density-scaling exponent of the modulus moves from $n=1.44$ to $n=2.25$,
 traversing much of the distance between the Gibson--Ashby stretching and
 bending limits: Maxwell counting is insufficient once member thickness is
@@ -81,16 +83,16 @@ mass: put the material on the spans.
 \end{abstract}
 
 \begin{highlights}
-\item Null models separate breadth of scales from ordering of scales at fixed
+\item Null models separate breadth of scales from ordering, at fixed
 connectivity
-\item Only the ordering moves the density-scaling exponent, from $n=1.44$ to
-$n=2.25$
-\item Connectivity varies under \SI{1.7}{\percent}, so Maxwell counting is
-not sufficient
+\item At fixed breadth, ordering alone moves the density exponent,
+$n=1.44$ to $n=2.25$
+\item Connectivity varies by only \SI{1.7}{\percent}, so Maxwell counting
+is not sufficient
 \item One descriptor gives $n=3-2s$ over $s=0.01$ to $1.00$ with no fitted
 constants
-\item The effect returns for 3D beams but not 3D plates: member dimension
-decides
+\item Member dimension decides: 3D beams carry the effect, 3D plates
+attenuate it $82\times$
 \end{highlights}
 
 \begin{keywords}
@@ -1218,7 +1220,7 @@ three reported power laws are not independent design variables.
 \item Holding the thickness multiset, nucleation configuration, generative rule
 and connectivity fixed, and varying only the assignment of scales to sites,
 moves the density-scaling exponent from $1.44$ to $2.25$.
-\item Connectivity varies by under \SI{1.7}{\percent} across that range, so
+\item Connectivity varies by only \SI{1.7}{\percent} across that range, so
 Maxwell counting is insufficient as a predictor for networks of heterogeneous
 member thickness.
 \item Treating the two compliances as additive gives $n=3-2s$. Measured over
@@ -1291,11 +1293,8 @@ All generation, solver, damage and analysis code, the seven verification
 suites, and one JSON record per specimen for every campaign --- including the
 specimens that failed, which carry an error field and are excluded by the
 analysis scripts rather than deleted --- are available at
-\url{https://github.com/sujon-spec/scale-rich}, with an archived snapshot
-deposited at Zenodo under
-% ADD the Zenodo DOI once the release is archived. Do not submit until the
-% repository is public AND this DOI resolves.
-\texttt{[Zenodo DOI]}. The repository also contains the
+\url{https://github.com/sujon-spec/scale-rich}; the state reported here is
+the release tagged \texttt{v1.0.0}. The repository also contains the
 manuscript source and the scripts that regenerate every figure and table from
 those records. The upstream scale-rich generator~\cite{Both2026} is used
 unmodified under its MIT licence and is fetched separately rather than

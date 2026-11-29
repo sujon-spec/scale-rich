@@ -21,10 +21,11 @@ pdfLaTeX and BibTeX; no settings need changing.
 1. **Funding and the generative-AI declaration.** Both are the author's to
    confirm; the funding section currently carries the standard "no specific
    grant" sentence.
-2. **Data availability.** The repository URL is filled in and live:
-   `https://github.com/sujon-spec/scale-rich`, public. What remains is the
-   `[Zenodo DOI]` placeholder for the archived snapshot. Do not submit until
-   that DOI resolves.
+2. **Data availability.** Complete. The statement points at
+   `https://github.com/sujon-spec/scale-rich`, public, and names the tagged
+   release `v1.0.0` so the link is version-pinned. No Zenodo deposit was
+   made; `.zenodo.json` and `tools/publish.py doi` remain in the repository,
+   so archiving later needs only a fresh tag after switching Zenodo on.
 3. **Journal.** The file is set up for the *International Journal of
    Mechanical Sciences*: abstract under 250 words, 6 keywords, numbered
    references, highlights supplied separately, and the declaration section
