@@ -22,3 +22,5 @@ done in 1149 s
   ordered  seed 2 N=96  rho=0.3617 Z3=6.68  E=0.13378 E/rho=0.3699  thin 7%  (190s)
   nullB    seed 2 N=96  rho=0.3625 Z3=6.70  E=0.11192 E/rho=0.3088  thin 0%  (176s)
 done in 1755 s
+  ordered  seed 3 N=96  rho=0.3645 Z3=6.92  E=0.14460 E/rho=0.3967  thin 7%  (341s)
+  nullB    seed 3 N=96  rho=0.3592 Z3=6.94  E=0.12943 E/rho=0.3604  thin 0%  (197s)

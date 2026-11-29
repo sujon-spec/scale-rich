@@ -69,7 +69,7 @@ bending limits: Maxwell counting is insufficient once member thickness is
 heterogeneous. That position follows one measurable quantity. Additive
 stretching and bending compliances give $n=3-2s$, where $s$ is the fraction of
 strain energy stored in stretching, with no fitted constants; the free fit
-over $s=0.01$ to $1.00$ is $n=3.09-1.94\,s$. A targeted-assignment experiment
+over $s=0.01$ to $1.00$ is $n=3.14-1.99\,s$. A targeted-assignment experiment
 establishes this causally ($r=-0.91$); the same descriptor orders damage
 tolerance and delocalisation. In three dimensions what decides the effect is
 the dimension of the members, not of the space: it is at most
@@ -258,8 +258,15 @@ the axial force as $N^{2}L_f/(2EA)$ against the total element energy, averaged
 over tension along $x$ and $y$.
 \item $n$, the density-scaling exponent, fitted by least squares to $\log E$
 against $\log\rhob$ over seven target densities from $0.06$ to $0.46$ with
-$20$ seeds each. A condition is retained only if it has $\ge50$ specimens,
-spans $\ge1$ decade in density and returns a standard error $\le0.35$.
+$20$ seeds each. A condition is retained only if it has $\ge50$ specimens and
+returns a standard error $\le0.35$. Because $\tau_0$ is matched per specimen
+the realized density range is wider than the target grid and differs between
+conditions; across the thirteen retained conditions it runs $0.90$ to $1.16$
+decades, and we report that span rather than imposing a one-decade threshold
+that nine of the thirteen would fail. The one condition the rule excludes is
+Null~B at $\alpha=0.7$, which has $14$ specimens over $0.13$ decades; fitting
+it regardless returns $n=8.0$, which is why it is excluded here and shown
+unfitted in Fig.~\ref{fig:main}a.
 We fit exponents by regression on the full specimen set rather than by reading
 slopes off log--log plots, for the reasons set out in~\cite{Clauset2009}.
 \item $\varphi_c$, the backbone threshold: elements are added thickest-first
@@ -461,19 +468,23 @@ in sliding windows, and each window is paired with its own mean $s$. To span
 the full range we add two anchors measured on the identical protocol --- a
 hexagonal honeycomb ($s\approx0.01$) and a square lattice ($s=1.000$).
 
-Over $63$ windows spanning $s=0.01$ to $1.00$ the free fit is
-$n=3.085-1.944\,s$ with $\mathrm{RMSE}=0.31$ against the prediction
+Over $76$ windows spanning $s=0.01$ to $1.00$ the free fit is
+$n=3.137-1.994\,s$ with $\mathrm{RMSE}=0.332$ against the prediction
 (Fig.~\ref{fig:theory}a,b). The anchors are recovered exactly: the square
 lattice returns $n=1.000$ at $s=1.000$, the honeycomb $n=2.98$ at $s=0.008$.
-Agreement improves as the local exponent is made less noisy --- free fits of
-$(3.29,-2.26)$, $(3.07,-1.94)$ and $(3.10,-2.07)$ for windows of $40$, $60$ and
-$80$ specimens, with RMSE falling from $0.42$ to $0.24$ to $0.20$ --- which is
-the behaviour expected if the residual is estimation noise rather than a
-systematic departure.
+The residual shrinks as the local exponent is made less noisy: widening the
+window from $40$ to $60$ to $80$ specimens takes the RMSE from $0.482$ to
+$0.332$ to $0.284$ over $133$, $76$ and $50$ windows. That is the behaviour
+expected if the residual is estimation noise. The fitted coefficients do
+not, however, approach $(3,-2)$ monotonically: they run $(3.385,-2.295)$,
+$(3.137,-1.994)$ and $(3.186,-2.127)$, so the widest window sits slightly
+further from the prediction than the middle one. All three lie within
+$0.39$ of it in the intercept and $0.30$ in the slope, and we claim
+agreement at that level rather than convergence.
 
 The relation is not carried by the anchors. Fitted on the scale-rich windows
-alone, which span only $s\in[0.40,0.75]$, the result is $n=3.069-1.931\,s$,
-indistinguishable from the fit including the anchors. The anchors confirm the
+alone, which span only $s\in[0.40,0.75]$, the result is $n=3.047-1.890\,s$
+over $39$ windows, indistinguishable from the fit including the anchors. The anchors confirm the
 endpoints rather than determining the slope.
 
 \paragraph{A second prediction fails, and the failure is informative}
@@ -481,7 +492,7 @@ If a network really reduced to two lumped compliances with constant $A$ and
 $B$, then \eqref{eq:s} requires $s/(1-s)=(A/B)\rhob^{2}$, so a log--log plot of
 $s/(1-s)$ against density must have slope exactly $2$. For the hexagonal
 honeycomb, where density is changed by scaling the wall thickness at fixed
-topology, the measured slope is $1.92$ --- the model holds. For scale-rich
+topology, the measured slope is $1.95$ --- the model holds. For scale-rich
 networks the slope is $0.46\pm0.05$ across twenty conditions
 (Fig.~\ref{fig:theory}c), even though their topology barely changes with
 density ($\mathrm{d}\log\langle\ell\rangle/\mathrm{d}\log\rhob\approx-0.05$,
@@ -1166,8 +1177,8 @@ Maxwell counting is insufficient as a predictor for networks of heterogeneous
 member thickness.
 \item Treating the two compliances as additive gives $n=3-2s$. Measured over
 $s=0.01$ to $1.00$, including a honeycomb and a square lattice as anchors on
-the same protocol, the free fit is $n=3.09-1.94\,s$, converging on the
-prediction as the exponent estimate is made less noisy.
+the same protocol, the free fit is $n=3.14-1.99\,s$, which sits within
+$0.14$ of the prediction in the intercept and $0.01$ in the slope.
 \item The backbone threshold $\varphi_c$ separates the families by an order of
 magnitude using geometry alone, and is a candidate screening descriptor.
 \item The same ordering controls damage delocalisation: $26\pm8$ broken
