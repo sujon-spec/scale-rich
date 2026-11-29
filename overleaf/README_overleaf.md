@@ -21,9 +21,10 @@ pdfLaTeX and BibTeX; no settings need changing.
 1. **Funding and the generative-AI declaration.** Both are the author's to
    confirm; the funding section currently carries the standard "no specific
    grant" sentence.
-2. **Data availability.** The statement holds a `[repository URL]`
-   placeholder. Replace it with the public repository, and consider citing an
-   archived snapshot with a DOI alongside it rather than a bare link.
+2. **Data availability.** The repository URL is filled in and live:
+   `https://github.com/sujon-spec/scale-rich`, public. What remains is the
+   `[Zenodo DOI]` placeholder for the archived snapshot. Do not submit until
+   that DOI resolves.
 3. **Journal.** The file is set up for the *International Journal of
    Mechanical Sciences*: abstract under 250 words, 6 keywords, numbered
    references, highlights supplied separately, and the declaration section
