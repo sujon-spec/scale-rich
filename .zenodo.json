@@ -1,0 +1,30 @@
+{
+  "title": "Ordering of scales, not breadth of scales, selects the deformation mechanism in network metamaterials: code and per-specimen data",
+  "description": "<p>Generators, solvers, campaign drivers, verification suites and raw per-specimen records for a study separating the breadth of scales in scale-rich network metamaterials from the correlation between them.</p><p>Null models hold the thickness multiset, the nucleation configuration, the generative rule and the connectivity fixed, and vary only which ligament receives which thickness. <code>results/</code> holds one JSON record per specimen for every campaign, including the specimens that failed, which carry an error field and are excluded by the analysis scripts rather than deleted. The figure scripts regenerate every figure and table in the manuscript from those records.</p><p>The published scale-rich generator (Both et al., Nature 659, 345-352, 2026) is MIT licensed and is fetched separately rather than redistributed here.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Sujon, Md Abu Shaid",
+      "affiliation": "Department of Mechanical and Production Engineering, Islamic University of Technology, Gazipur, Bangladesh"
+    }
+  ],
+  "keywords": [
+    "architected materials",
+    "mechanical metamaterials",
+    "network materials",
+    "bending-dominated",
+    "stretching-dominated",
+    "Maxwell counting",
+    "finite element method"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41586-026-11191-2",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+  ,"notes": "Once the accompanying paper has a DOI, add it here with relation isSupplementTo."
+}
