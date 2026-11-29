@@ -15,3 +15,10 @@
   ordered  seed 4 N=48  rho=0.3611 Z3=6.73  E=0.14993 E/rho=0.4152  thin 24%  (32s)
   nullB    seed 4 N=48  rho=0.3563 Z3=6.96  E=0.13734 E/rho=0.3855  thin 34%  (14s)
 done in 1149 s
+  ordered  seed 0 N=96  rho=0.3604 Z3=6.60  E=0.12733 E/rho=0.3533  thin 9%  (376s)
+  nullB    seed 0 N=96  rho=0.3566 Z3=6.78  E=0.12145 E/rho=0.3406  thin 0%  (264s)
+  ordered  seed 1 N=96  rho=0.3616 Z3=6.85  E=0.12502 E/rho=0.3458  thin 8%  (339s)
+  nullB    seed 1 N=96  rho=0.3602 Z3=7.02  E=0.12407 E/rho=0.3444  thin 0%  (261s)
+  ordered  seed 2 N=96  rho=0.3617 Z3=6.68  E=0.13378 E/rho=0.3699  thin 7%  (190s)
+  nullB    seed 2 N=96  rho=0.3625 Z3=6.70  E=0.11192 E/rho=0.3088  thin 0%  (176s)
+done in 1755 s

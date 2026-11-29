@@ -72,9 +72,10 @@ strain energy stored in stretching, with no fitted constants; the free fit
 over $s=0.01$ to $1.00$ is $n=3.09-1.94\,s$. A targeted-assignment experiment
 establishes this causally ($r=-0.91$); the same descriptor orders damage
 tolerance and delocalisation. In three dimensions what decides the effect is
-the dimension of the members, not of the space: it vanishes for plate networks
-(ratio $1.00$) and returns larger for beam networks built from the same cut
-(median $15.8$ against $5.2$), all $140$ matched pairs agreeing. The mechanism
+the dimension of the members, not of the space: it is at most
+\SI{8}{\percent} for plate networks and returns at full strength for beam
+networks built from the same cut (median $15.8$ against $5.2$), all $140$
+matched pairs agreeing. The mechanism
 is a spanning backbone of thick members. The design rule costs nothing in
 mass: put the material on the spans.
 \end{abstract}
@@ -681,7 +682,7 @@ connectivity held to a \SI{0.8}{\percent} spread: at $\alpha=0.7$ the exponent
 runs $1.45\pm0.13$ at $\rs=+1.00$ and $1.88\pm0.18$ at $\rs=+0.30$, with $s$
 falling monotonically from $0.697$ to $0.547$.
 
-\subsection{Three dimensions: the effect does not transfer}
+\subsection{Three dimensions: the effect all but disappears for plates}
 \label{sec:threed}
 
 The published framework extends to three dimensions by growing plates instead
@@ -719,14 +720,32 @@ controlled, and it is the only one we report.
 
 \paragraph{Result}
 At $\bar\rho\simeq0.36$, with $Z_3$ matched to \SI{1.8}{\percent} and an
-identical thickness multiset, the ordered and Null B families have the same
-specific stiffness. The ratio
-$(E/\bar\rho)_{\text{ordered}}/(E/\bar\rho)_{\text{Null B}}$ is $1.002$ on a
-$48^3$ grid over five seeds and $1.011$ on a $64^3$ grid over three; the paired
-differences are $+0.0005\pm0.0297$ ($t=0.04$) and $+0.0037\pm0.0315$ ($t=0.20$)
-respectively. Refining the grid raises both families by the same few per cent
-and does not open a gap. The same comparison in two dimensions gives a ratio of
-$3.2$ (Fig.~\ref{fig:threed}).
+identical thickness multiset, no grid resolves a significant difference in
+specific stiffness between the ordered and Null~B families. The paired
+difference is $+0.0005\pm0.0297$ ($t=0.04$) on a $48^3$ grid over five seeds,
+$+0.0037\pm0.0315$ ($t=0.20$) on $64^3$ over three, and $+0.0250\pm0.0317$
+($t=1.37$) on $96^3$ over three.
+
+The point estimate nonetheless drifts upward as the grid is refined, the
+ratio $(E/\bar\rho)_{\text{ordered}}/(E/\bar\rho)_{\text{Null B}}$ running
+$1.003$, $1.014$, $1.080$, while the scatter stays near $0.03$ throughout. The
+drift is therefore in the mean and not in the noise, and we report it rather
+than quoting the coarsest grid. Two readings are consistent with it. A plate
+thinner than one voxel is rasterised one voxel thick rather than dropped,
+which inflates its stiffness; the unresolved mass fraction falls from
+\SI{33}{\percent} to zero for Null~B across these grids but only from
+\SI{26}{\percent} to \SI{8}{\percent} for the ordered family, so at $96^3$ the
+ordered family is the only one still carrying thickened plates and part of the
+\SI{8}{\percent} may be that artefact. It may equally be a small real effect.
+Three seeds cannot separate the two, and we do not claim to.
+
+What the experiment does bound is the size. Whatever the plate effect is, it
+is at most \SI{8}{\percent} at the finest grid, against \SI{220}{\percent} for
+the same null-model experiment on two-dimensional beams and
+\SI{1485}{\percent} on three-dimensional ones (\S\ref{sec:beam}). That is a
+difference of two orders of magnitude, and it is the contrast rather than the
+exact value of the plate ratio that the argument below rests on
+(Fig.~\ref{fig:threed}).
 
 \paragraph{Why}
 We suggest the difference lies in the dimension of the members themselves,
@@ -750,7 +769,8 @@ tests it.
 \centering
 \includegraphics[width=\textwidth]{fig_threed}
 \caption{The null-model experiment in three dimensions.
-(a) Specific stiffness at matched density on two grids; the families coincide.
+(a) Specific stiffness at matched density; no grid resolves a significant
+difference between the families.
 (b) The control: contact degree matched to \SI{1.8}{\percent}.
 (c) The same ratio in two and three dimensions. A two-dimensional member is
 a strut, and one ligament is the whole of its link; a three-dimensional
@@ -810,7 +830,7 @@ strongest exactly where the beam model is most trustworthy, which is the
 opposite of what an idealisation artefact would do. Nor does it depend on the grip condition:
 replacing the clamped loaded faces by free-sided ones moves the 3D median from
 $25$ to $34$ over five seeds at $\rhob=0.03$, in the same direction. Against the plate networks of
-Section~\ref{sec:threed}, which give $1.00$, the contrast is unambiguous:
+Section~\ref{sec:threed}, bounded at \SI{8}{\percent}, the contrast is unambiguous:
 what decides the effect is the dimension of the members, not of the space.
 
 \paragraph{Mechanism}
@@ -1157,10 +1177,12 @@ the same descriptor $s$ predicts it ($r=+0.76$ to $+0.86$).
 ($r=-0.91$), which establishes it causally. The design rule is to put the
 material on the spans; the published age-based schedule already approximates
 it.
-\item The effect does not transfer to plate-based networks in three
-dimensions: at matched density and matched contact degree the ordered and
-control families have the same specific stiffness, ratio $1.00$. We attribute
-this to the dimension of the members --- a two-dimensional plate routes load
+\item The effect all but disappears for plate-based networks in three
+dimensions: at matched density and matched contact degree no grid from
+$48^3$ to $96^3$ resolves a significant difference, and the effect is
+bounded at \SI{8}{\percent} against \SI{220}{\percent} for the same
+experiment on two-dimensional beams. We attribute this to the dimension of
+the members --- a two-dimensional plate routes load
 around a weak patch within itself, while a one-dimensional ligament is the
 whole of its link in the graph.
 \item That reading is confirmed. Rebuilding both dimensions from one
