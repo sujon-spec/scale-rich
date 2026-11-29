@@ -40,3 +40,6 @@ venv/
 # Scratch build used when a viewer holds manuscript.pdf open
 paper/manuscript_build.*
 overleaf/scale_rich_manuscript.pdf
+overleaf/highlights.aux
+overleaf/highlights.log
+overleaf/*.abs

@@ -117,6 +117,10 @@ with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(HERE / "references.bib", "references.bib")
     z.write(HERE / "highlights.tex", "highlights.tex")
     z.write(HERE / "README_overleaf.md", "README.md")
+    # the CAS class travels with the project so it builds on any Overleaf
+    # or TeX Live that does not already carry the bundle
+    for f in ("cas-sc.cls", "cas-common.sty", "cas-dc.cls"):
+        z.write(HERE / f, f)
     for f in sorted((HERE / "figures").glob("fig_*.pdf")):
         z.write(f, "figures/" + f.name)
 if (HERE / "main.pdf").exists():

@@ -5,11 +5,15 @@ pdfLaTeX and BibTeX; no settings need changing.
 
 ## Contents
 
-- `main.tex` — the manuscript, Elsevier `elsarticle` class, `preprint` mode
+- `main.tex` — the manuscript, Elsevier CAS class (`cas-sc`, single column)
+- `cas-sc.cls`, `cas-common.sty`, `cas-dc.cls` — the CAS bundle, shipped so
+  the project builds anywhere; `cas-dc` is the two-column sibling if a
+  final-layout check is wanted
 - `references.bib` — 23 references, every one carrying a DOI or an arXiv
   identifier
-- `highlights.tex` — the Highlights, which Elsevier takes as a separate file
-  at submission
+- `highlights.tex` — the Highlights as a standalone file, which Elsevier takes
+  separately at submission. It is generated from the `highlights` environment
+  in `main.tex`; edit them there, not here
 - `figures/` — eight vector figures (PDF)
 
 ## Before submission
@@ -21,9 +25,14 @@ pdfLaTeX and BibTeX; no settings need changing.
    placeholder. Replace it with the public repository, and consider citing an
    archived snapshot with a DOI alongside it rather than a bare link.
 3. **Journal.** The file is set up for the *International Journal of
-   Mechanical Sciences*. For another Elsevier journal change the `\journal{}`
-   line; for a final-layout check change `[preprint,12pt]` to `[final,5p]`.
-4. **Figure naming.** Figures are `figures/fig_*.pdf`. The `fig_` prefix is
+   Mechanical Sciences*: abstract under 250 words, 6 keywords, numbered
+   references, highlights supplied separately, and the declaration section
+   titled as IJMS prescribes. For a final-layout check swap `cas-sc` for
+   `cas-dc` on the `\documentclass` line.
+4. **ORCID.** `\printorcid` is suppressed in the preamble because CAS
+   otherwise prints an empty "ORCID(s):" footnote. Add `orcid=...` to the `\author`
+   line and delete the suppression.
+5. **Figure naming.** Figures are `figures/fig_*.pdf`. The `fig_` prefix is
    not cosmetic: a figure called `main.pdf` collides with the output of
    `main.tex` and the build fails with a confusing xpdf error.
 
